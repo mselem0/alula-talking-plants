@@ -74,7 +74,8 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 .card:hover h3{color:var(--oldtown)}
 .card h3{font-size:1.15rem;font-weight:500;margin:16px 4px 0;color:var(--ink);padding-top:12px;border-top:1px solid var(--line);transition:color .2s ease}
 .card .sci,.sci{font:italic 400 .82rem/1.4 var(--font);color:var(--mountain);direction:ltr;text-align:start;unicode-bidi:isolate;margin:2px 4px 0}
-.card .sci{text-align:right}
+.card .sci{text-align:left}
+[dir=rtl] .card .sci{text-align:right}
 .hint{margin:12px 4px 0;display:inline-flex;align-items:center;gap:8px;color:var(--oldtown);font-weight:500;font-size:.85rem;letter-spacing:.02em;min-height:28px}
 .hint .dot{width:28px;height:28px;border-radius:50%;border:1px solid currentColor;display:grid;place-items:center}
 .hint .dot .icon{width:12px;height:12px;stroke-width:1.5}
@@ -99,14 +100,14 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 .player.is-playing .pbtn .i-pause{display:block}
 .player.is-playing .pbtn{border-color:var(--frankincense)}
 .pmain{flex:1;min-width:0}
-.pbar{position:relative;height:44px;display:flex;align-items:center;direction:rtl;margin-inline:8px}
+.pbar{position:relative;height:44px;display:flex;align-items:center;direction:inherit;margin-inline:8px}
 .ptrack{position:absolute;inset-inline:0;height:3px;border-radius:2px;background:var(--sandstone);overflow:hidden}
 .pfill{position:absolute;inset-block:0;inset-inline-start:0;width:calc(var(--p)*1%);background:var(--oasis)}
-.pbar input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;direction:rtl}
+.pbar input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer;direction:inherit}
 .pbar:focus-within .ptrack{outline:2px solid var(--oldtown);outline-offset:6px}
-.pthumb{position:absolute;top:50%;inset-inline-start:calc(var(--p)*1%);width:14px;height:14px;border-radius:50%;background:var(--beige);border:2px solid var(--oasis);transform:translate(50%,-50%);pointer-events:none}
+.pthumb{position:absolute;top:50%;inset-inline-start:calc(var(--p)*1%);width:14px;height:14px;border-radius:50%;background:var(--beige);border:2px solid var(--oasis);transform:translate(-50%,-50%);pointer-events:none}
 [dir=rtl] .pthumb{transform:translate(50%,-50%)}
-.ptime{display:flex;justify-content:space-between;direction:ltr;font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--mountain);margin-top:-6px}
+.ptime{display:flex;justify-content:space-between;direction:inherit;font-variant-numeric:tabular-nums;font-size:.82rem;color:var(--mountain);margin-top:-6px}
 .perr{display:none;margin:12px 0 0;font-size:.9rem;color:var(--majdoul);border-inline-start:3px solid var(--ochre);padding-inline-start:10px}
 .player.has-error .perr{display:block}
 .transcript{position:relative;margin:18px 0 0;padding:14px 16px;max-height:12.5rem;overflow-y:auto;background:var(--beige);border:1px solid var(--line);border-radius:var(--radius);font-size:1.15rem;line-height:2.15;scroll-behavior:auto;overscroll-behavior:contain}
@@ -134,10 +135,11 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 .pn a,.btn{display:flex;align-items:center;gap:8px;min-height:52px;padding:8px 16px;border-radius:var(--radius);background:var(--beige);border:1px solid var(--line);text-decoration:none;color:var(--oasis);font-weight:500;transition:border-color .2s ease,background-color .2s ease,color .2s ease}
 .pn a:hover,.btn:hover{border-color:var(--gold);background:var(--sandstone)}
 .pn a small{display:block;font-weight:400;font-size:.75rem;color:var(--mountain);line-height:1.2}
-.pn .next{justify-content:flex-end;text-align:left}
+.pn .next{justify-content:flex-end;text-align:end}
 .pn .all{grid-column:1/-1;justify-content:center;background:var(--oasis);color:var(--beige);border-color:var(--oasis)}
 .pn .all:hover{background:var(--ikmah);border-color:var(--ikmah)}
 .pn .icon{width:22px;height:22px}
+[dir=ltr] .pn .prev .icon,[dir=ltr] .pn .next .icon{transform:scaleX(-1)}
 @media(min-width:900px){
   .plant{padding-top:56px}
   .plant-grid{grid-template-columns:360px minmax(0,1fr);gap:64px;align-items:start}
