@@ -27,6 +27,33 @@
     });
   }
 
+
+  var TEXTS = {
+    ar: {site:'حكايات الواحة', notFoundTitle:'لم نعثر على هذه النبتة', notFound:'قد يكون الرمز قديمًا أو الرابط غير مكتمل. تصفّح كل النباتات واختر حكايتك.', all:'كل النباتات', prev:'السابقة', next:'التالية', ask:'اسأل النبتة', soon:'قريبًا', askDesc:'قريبًا ستتمكّن من محادثة النبتة وطرح أسئلتك عليها.', tap:'المس الشاشة لتسمع حكايتي', welcomeTap:'المس الشاشة لتسمع الترحيب', listen:'اسمع التحية الترحيبية', listenHint:'اضغط للاستماع', welcomeLabel:'التحية الترحيبية', listenTitle:'استمع لحكاية', playerPlay:'تشغيل حكاية', playerPause:'إيقاف مؤقت لحكاية', position:'موضع التشغيل', transcript:'نص الحكاية', err:'تعذّر تحميل الصوت. تحقّق من الاتصال ثم حاول مرة أخرى.', plantCharacter:'شخصية نبتة', notFoundPage:'النبتة غير موجودة', entrance:'مشتل العلا', tagline:'لكل نبتة في العلا حكاية… امسح واستمع', noScript:'يحتاج هذا الموقع إلى تفعيل جافاسكربت.', language:'اللغة', skip:'انتقل إلى المحتوى'},
+    en: {site:'Oasis Stories', notFoundTitle:'Plant not found', notFound:'This code may be old or the link may be incomplete. Browse all plants and choose a story.', all:'All plants', prev:'Previous', next:'Next', ask:'Ask the plant', soon:'Coming soon', askDesc:'You will soon be able to talk with the plant and ask it questions.', tap:'Tap the screen to hear my story', welcomeTap:'Tap the screen to hear the welcome', listen:'Listen to the welcome', listenHint:'Tap to listen', welcomeLabel:'Welcome', listenTitle:'Listen to', playerPlay:'Play story by', playerPause:'Pause story by', position:'Playback position', transcript:'Story transcript', err:'Audio could not be loaded. Check your connection and try again.', plantCharacter:'Plant character', notFoundPage:'Plant not found', entrance:'AlUla nursery', tagline:'Every plant in AlUla has a story… scan and listen', noScript:'This site requires JavaScript.', language:'Language', skip:'Skip to content'},
+    fr: {site:'Histoires de l’oasis', notFoundTitle:'Plante introuvable', notFound:'Ce code est peut-être ancien ou le lien incomplet. Parcourez toutes les plantes et choisissez une histoire.', all:'Toutes les plantes', prev:'Précédente', next:'Suivante', ask:'Interroger la plante', soon:'Bientôt', askDesc:'Vous pourrez bientôt parler avec la plante et lui poser vos questions.', tap:'Touchez l’écran pour écouter mon histoire', welcomeTap:'Touchez l’écran pour écouter le mot d’accueil', listen:'Écouter le mot d’accueil', listenHint:'Touchez pour écouter', welcomeLabel:'Accueil', listenTitle:'Écouter', playerPlay:'Écouter l’histoire de', playerPause:'Mettre en pause', position:'Position de lecture', transcript:'Texte de l’histoire', err:'Impossible de charger le son. Vérifiez votre connexion puis réessayez.', plantCharacter:'Personnage plante', notFoundPage:'Plante introuvable', entrance:'Pépinière d’AlUla', tagline:'Chaque plante d’AlUla a une histoire… scannez et écoutez', noScript:'Ce site nécessite JavaScript.', language:'Langue', skip:'Aller au contenu'},
+    zh: {site:'绿洲故事', notFoundTitle:'未找到植物', notFound:'二维码可能已过期，或链接不完整。浏览所有植物并选择一个故事。', all:'所有植物', prev:'上一株', next:'下一株', ask:'询问植物', soon:'即将推出', askDesc:'您很快就可以与植物对话并向它提问。', tap:'轻触屏幕，聆听我的故事', welcomeTap:'轻触屏幕，聆听欢迎词', listen:'聆听欢迎词', listenHint:'轻触聆听', welcomeLabel:'欢迎', listenTitle:'聆听', playerPlay:'播放故事：', playerPause:'暂停故事：', position:'播放进度', transcript:'故事文本', err:'无法加载音频。请检查网络连接后重试。', plantCharacter:'植物角色', notFoundPage:'未找到植物', entrance:'欧拉苗圃', tagline:'欧拉的每株植物都有一个故事……扫码聆听', noScript:'此网站需要启用 JavaScript。', language:'语言', skip:'跳至内容'}
+  };
+  var params = new URLSearchParams(location.search);
+  var requested = params.get('lang');
+  var saved = null; try { saved = localStorage.getItem('oasis-language'); } catch (_) {}
+  var LANG = /^(ar|en|fr|zh)$/.test(requested || '') ? requested : (/^(ar|en|fr|zh)$/.test(saved || '') ? saved : 'ar');
+  var T = TEXTS[LANG];
+  document.documentElement.lang = LANG; document.documentElement.dir = LANG === 'ar' ? 'rtl' : 'ltr';
+  try { localStorage.setItem('oasis-language', LANG); } catch (_) {}
+  document.querySelectorAll('[data-lang]').forEach(function (b) {
+    b.classList.toggle('is-active', b.dataset.lang === LANG);
+    if (b.dataset.lang === LANG) b.setAttribute('aria-current','true'); else b.removeAttribute('aria-current');
+    b.addEventListener('click', function () {
+      try { localStorage.setItem('oasis-language', b.dataset.lang); } catch (_) {}
+      var u=new URL(location.href); u.searchParams.set('lang',b.dataset.lang); location.href=u.href;
+    });
+  });
+  document.querySelectorAll('.lang').forEach(function(el){el.setAttribute('aria-label',T.language)});
+  var skip=document.querySelector('.sr-only'); if(skip) skip.textContent=T.skip;
+  var selected = window.PLANTS_BY_LANG && window.PLANTS_BY_LANG[LANG] || {welcome:{},plants:[]};
+  window.LANG = LANG; window.T = T; window.WELCOME = selected.welcome; window.PLANTS = selected.plants;
+
   /* ---- character image or elegant line-art placeholder (single colour strokes, no fills) ---- */
   var INK = '#14332D', GOLD = '#14332D';
   function leaf(x, y, angle, len) {
@@ -54,9 +81,9 @@
     opts = opts || {};
     var cls = 'frame' + (p.image ? ' has-img' : '');
     var inner = (opts.video && p.video && p.image)
-      ? '<video class="talk" src="' + esc(p.video) + '" poster="' + esc(p.image) + '" playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="' + esc('شخصية نبتة ' + p.name + ' تتحدث') + '" width="600" height="900"></video>'
+      ? '<video class="talk" src="' + esc(p.video) + '" poster="' + esc(p.image) + '" playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="' + esc(T.plantCharacter + ' ' + p.name) + '" width="600" height="900"></video>'
       : p.image
-      ? '<img src="' + esc(p.image) + '" alt="' + esc('شخصية نبتة ' + p.name) + '" ' + (opts.eager ? '' : 'loading="lazy" ') + 'decoding="async" width="683" height="1024">'
+      ? '<img src="' + esc(p.image) + '" alt="' + esc(T.plantCharacter + ' ' + p.name) + '" ' + (opts.eager ? '' : 'loading="lazy" ') + 'decoding="async" width="683" height="1024">'
       : placeholder(p, opts.name);
     return '<div class="' + cls + '">' + inner + '</div>';
   }
@@ -75,12 +102,12 @@
     root.classList.add('player');
     root.innerHTML =
       '<div class="ptop">' +
-      '<button type="button" class="pbtn" aria-label="تشغيل حكاية ' + esc(item.name) + '">' + icon('play', 'i-play') + icon('pause', 'i-pause') + '</button>' +
+      '<button type="button" class="pbtn" aria-label="' + esc(T.playerPlay + ' ' + item.name) + '">' + icon('play', 'i-play') + icon('pause', 'i-pause') + '</button>' +
       '<div class="pmain"><div class="pbar"><div class="ptrack"><div class="pfill"></div></div><div class="pthumb"></div>' +
-      '<input type="range" min="0" max="1000" value="0" step="1" aria-label="موضع التشغيل"></div>' +
+      '<input type="range" min="0" max="1000" value="0" step="1" aria-label="' + esc(T.position) + '"></div>' +
       '<div class="ptime" aria-hidden="true"><span class="cur">0:00</span><span class="tot">' + fmt(item.duration) + '</span></div></div></div>' +
-      '<p class="perr" role="alert">تعذّر تحميل الصوت. تحقّق من الاتصال ثم حاول مرة أخرى.</p>' +
-      '<div class="transcript" tabindex="0" aria-label="نص الحكاية">' +
+      '<p class="perr" role="alert">' + esc(T.err) + '</p>' +
+      '<div class="transcript" tabindex="0" aria-label="' + esc(T.transcript) + '">' +
       phrases.map(function (p, i) { return '<span class="ph-s" data-i="' + i + '">' + esc(p.t) + '</span> '; }).join('') +
       '</div>';
 
@@ -123,7 +150,7 @@
 
     function setPlaying(on) {
       root.classList.toggle('is-playing', on);
-      btn.setAttribute('aria-label', (on ? 'إيقاف مؤقت لحكاية ' : 'تشغيل حكاية ') + item.name);
+      btn.setAttribute('aria-label', (on ? T.playerPause + ' ' : T.playerPlay + ' ') + item.name);
     }
     function pauseOthers() { if (active && active !== api) active.pause(); active = api; }
 
@@ -229,5 +256,5 @@
     });
   }
 
-  window.Oasis = { icon: icon, esc: esc, figure: figure, placeholder: placeholder, createPlayer: createPlayer, fmt: fmt, tapToListen: tapToListen, startWithGesture: startWithGesture };
+  window.Oasis = { lang: LANG, text: T, icon: icon, esc: esc, figure: figure, placeholder: placeholder, createPlayer: createPlayer, fmt: fmt, tapToListen: tapToListen, startWithGesture: startWithGesture };
 })();

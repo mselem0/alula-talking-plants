@@ -1,9 +1,4 @@
 {
- "rosemary-video": {
-  "image": "img/rosemary-video.webp",
-  "sci": "Salvia rosmarinus",
-  "video": "video/rosemary-video.mp4"
- },
  "date-palm": {
   "image": "img/date-palm.webp",
   "sci": "Phoenix dactylifera 'Barni'"
@@ -62,5 +57,8 @@
  "hibiscus": {
   "image": "img/hibiscus.webp",
   "sci": "Hibiscus sabdariffa"
+ },
+ "welcome": {
+  "image": "img/welcome.webp"
  }
 }

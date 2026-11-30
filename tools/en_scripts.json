@@ -1,0 +1,82 @@
+[
+ {
+  "id": "welcome",
+  "title": "Welcome",
+  "script": "Welcome to the AlUla nursery. Here, the plants tell their own stories. Scan the code in front of any plant, choose your language, and listen as it tells you about its history, characteristics, growth stages, and uses. Enjoy your visit."
+ },
+ {
+  "id": "date-palm",
+  "title": "Date Palm | Barni",
+  "script": "Imagine the oases of AlUla without palm trees.. What would they look like? For generations, my trees have provided people with dates and shade, while my fronds and trunks have been used in everyday life. Today, the AlUla nursery cares for Barni date palms as part of its mother-tree collection, helping preserve important varieties for future generations. The next time you visit the oasis, look up for a moment... You'll find me there, carrying a piece of AlUla's story."
+ },
+ {
+  "id": "fig",
+  "title": "Local Fig",
+  "script": "My story could have remained hidden among the old trees of the oasis, but someone decided to give it a new beginning.. The nursery team discovered one of my local varieties in the oases of AlUla and successfully propagated it by planting one hundred cuttings, which went on to bear fruit. Do you know what's beautiful about that? A fruit once known to this land can grow again, ready to be enjoyed by a generation that hasn't even been born yet. That's why I like to say that every tree carries a memory worth preserving."
+ },
+ {
+  "id": "mango",
+  "title": "Mango | Zabda, Sanara & Keitt",
+  "script": "Some of you love mangoes that are sweet and soft, while others prefer them firmer or slightly less ripe. And I love that everyone has their own preference.. At the AlUla nursery, you'll discover varieties with names such as Zabda, Sanara, and Keitt. Our fruits may differ in shape and size, but behind every variety is a journey of trials and careful cultivation, helping specialists discover which varieties are best suited to AlUla's environment. Now tell me, which type of mango is your favorite?"
+ },
+ {
+  "id": "navel-orange",
+  "title": "Citrus | Navel Orange",
+  "script": "Come a little closer and take a look at the end of my fruit. Can you see that small shape that looks like a belly button? That's exactly where my name, Navel Orange, comes from.. I'm one of the citrus varieties cared for at the AlUla nursery as part of its mother-tree collection. Here, specialists propagate trees and prepare their seedlings so they are ready to grow in the fields. The next time you eat an orange, take a closer look... It might just be one of my relatives.."
+ },
+ {
+  "id": "citron",
+  "title": "Citrus | Citron",
+  "script": "Don't be too quick to judge me by my appearance.. My fruit may look a little unusual compared with the lemons and oranges you're used to seeing. My name is Citron, and I'm one of the citrus varieties cared for at the AlUla nursery. Look at my size and the texture of my peel, then compare me with my citrus relatives. Isn't it wonderful that every fruit has its own personality? That's why different varieties are carefully studied here, helping specialists understand their characteristics and suitability for AlUla's environment."
+ },
+ {
+  "id": "sweet-lemon",
+  "title": "Citrus | Sweet Lemon",
+  "script": "A lemon... but sweet? Yes, you heard my name correctly.. You're probably used to associating lemons with a sour taste, but I'm known as the Sweet Lemon. I'm one of the citrus varieties preserved within the mother-tree collection at the AlUla nursery. Our varieties differ in flavor and characteristics, which makes discovering them so interesting. If you ever get the chance to taste my fruit, compare it with the lemons you already know... I might surprise you.."
+ },
+ {
+  "id": "saffron",
+  "title": "Saffron",
+  "script": "You've probably seen my red threads in a rice dish or a cup of tea, but how many of you have seen my beautiful purple flower? I'm saffron, and I'd love to tell you about an achievement here in AlUla. My cultivation began as part of agricultural research trials, and the nursery successfully completed its first harvest in the experimental field. But the story didn't end there.. Saffron produced in AlUla achieved Grade One classification under the international saffron quality standard. My threads may be tiny, but there's a great deal of work behind them.."
+ },
+ {
+  "id": "tomato",
+  "title": "Tomato",
+  "script": "I'm sure we've met before.. Perhaps in a salad, a glass of juice, or a sauce you love. But let me share a little secret: my usefulness doesn't have to end when I'm no longer fresh. When my fruits are in good condition, they can be dried and used in new ways. Here at the AlUla nursery, tomatoes are dried and can be transformed into slices or powder for cooking. Take a look at me before and after drying... My appearance has changed, but my story isn't over.."
+ },
+ {
+  "id": "hot-pepper",
+  "title": "Hot Pepper",
+  "script": "Watch out.. I may be small, but my flavor isn't always gentle.. I'm the hot pepper, and I know some of you love me, while others prefer to keep their distance. At the AlUla nursery, I have another experience to share: drying. Once my fruits are ready for harvest, healthy peppers can be dried to help preserve them for longer. Watch how my appearance and texture change during the drying process. With a little care and the right preservation method, I can continue to be useful even after harvest season ends."
+ },
+ {
+  "id": "rosemary",
+  "title": "Rosemary",
+  "script": "Before you look at me, come a little closer and smell my leaves. You might recognize me by my fragrance before you even know my name.. I'm rosemary, and one of my special qualities is that my distinctive aroma can remain even after drying. At the AlUla nursery, my branches are dried as part of the crop preparation process. Sometimes, just a small amount of me is enough to bring a familiar fragrance to a place or a dish. Remember me through your sense of smell, because some plants are remembered more for their fragrance than their appearance.."
+ },
+ {
+  "id": "moringa",
+  "title": "Peregrina | Arabian Moringa",
+  "script": "Who would have thought that a tiny seed could hold something as valuable as oil? My name is Peregrina, and some people also know me as Arabian Moringa. I'm one of the plants whose seedlings are produced and carefully nurtured at the AlUla nursery before being transferred to planting locations. My seeds can be used to extract a plant-based oil, and you'll discover one of its uses during the workshop dedicated to me. The next time you see my seeds, remember that plants can hold benefits much greater than their size might suggest."
+ },
+ {
+  "id": "grapevine",
+  "title": "Grapevine",
+  "script": "When you see a bunch of grapes, the first thing that probably comes to mind is their taste. But long before my fruit reaches your hands, I've already been on quite a journey. My story begins as a small plant that needs care and patience before it becomes strong enough to grow in its permanent home. At the AlUla nursery, specialists work on propagating grapevines as part of their fruit-tree production activities. The next time you enjoy a grape, remember that behind it was once a tiny seedling someone carefully nurtured."
+ },
+ {
+  "id": "seedlings",
+  "title": "Vegetable Seedlings",
+  "script": "Take a good look at me... I'm tiny, aren't I? You might not even be able to tell what kind of vegetable I'll become yet.. Here in the protected greenhouses of the AlUla nursery, my life begins with careful attention to temperature, humidity, and the conditions I need to grow. I need time for my roots and leaves to develop before I'm ready to move into the field. Don't judge me by my size today. Every big plant was once a little seedling like me.."
+ },
+ {
+  "id": "henna",
+  "title": "Henna",
+  "script": "At weddings, Eid celebrations, and special occasions, you may have seen my designs on people's hands long before seeing my leaves.. I'm henna, and the beautiful patterns you love begin their journey as leaves on a green plant. My leaves are dried and ground, then prepared into a paste used by henna artists to create different shapes and decorative patterns. Isn't it wonderful how simple leaves can become a work of art in the hands of a talented person? During my workshop, you'll discover this journey and perhaps choose a henna design that will remind you of AlUla."
+ },
+ {
+  "id": "hibiscus",
+  "title": "Hibiscus | Roselle",
+  "script": "A beautiful red color and a drink that might remind you of a family gathering or a warm summer day... Have you guessed who I am? I'm hibiscus.. Many people enjoy my infusion hot or cold, but I'd love to show you another side of my story. When the appropriate parts of my plant are soaked in water, they release a beautiful color that can be used in a creative fabric-coloring activity. Imagine that.. The color you see in your cup can also be used to create something beautiful on fabric. In my workshop, you'll discover how a plant can bring together flavor, color, and creativity."
+ }
+]

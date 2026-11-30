@@ -43,8 +43,8 @@ def file_svg(url, path):
 
 def load_plants():
     s = (ROOT / "data/plants.js").read_text(encoding="utf-8")
-    m = re.search(r"window\.PLANTS\s*=\s*(\[.*?\n\]);", s, re.S)
-    return sorted(json.loads(m.group(1)), key=lambda p: p["n"])
+    m = re.search(r"window\.PLANTS_BY_LANG\s*=\s*(\{.*?\n\});", s, re.S)
+    return sorted(json.loads(m.group(1))["ar"]["plants"], key=lambda p: p["n"])
 
 
 FOOT = ('<div class="foot"><img src="img/rcu-logo-gold.svg" alt="الهيئة الملكية لمحافظة العلا"></div>')
@@ -95,6 +95,9 @@ def main():
     plants = load_plants()
     (ROOT / "qr").mkdir(exist_ok=True)
     file_svg(ENTRANCE_URL, ROOT / "qr/entrance.svg")
+    expected = {"entrance.svg"} | {f"{p['id']}.svg" for p in plants}
+    for old in (ROOT / "qr").glob("*.svg"):
+        if old.name not in expected: old.unlink()
     for p in plants:
         file_svg(plant_url(p["id"]), ROOT / f"qr/{p['id']}.svg")
 
