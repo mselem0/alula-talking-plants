@@ -49,7 +49,7 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 .brand-row .leaf{display:inline-flex;color:var(--oldtown)}
 
 /* ---------- hero ---------- */
-.hero{background:var(--oasis);color:var(--beige);position:relative;overflow:hidden;padding:44px 0 0}
+.hero{background:var(--oasis);color:var(--beige);position:relative;overflow:hidden;padding:28px 0}
 .hero::before{content:"";position:absolute;inset-inline:0;bottom:0;height:200px;pointer-events:none;background:var(--land) no-repeat left bottom/900px auto;opacity:.9}
 .hero .wrap{position:relative}
 .eyebrow{display:block;font-size:.85rem;font-weight:500;letter-spacing:.08em;color:var(--frankincense);border-top:1px solid var(--gold);padding-top:12px;margin-bottom:22px;max-width:30rem}
@@ -57,11 +57,11 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 .hero p.tag{font-size:1.1rem;font-weight:400;margin:0 0 36px;max-width:34ch;color:var(--sandstone)}
 .hero-player{background:var(--beige);color:var(--ink);border-radius:var(--radius) var(--radius) 0 0;border-top:2px solid var(--gold);padding:22px 20px 24px;margin-bottom:0;position:relative}
 .hero-player .pt{display:flex;align-items:center;gap:10px;font:500 .9rem var(--font);letter-spacing:.04em;color:var(--oldtown);margin:0 0 16px}
-.hero-grid{display:grid;gap:0}
+.hero-grid{display:grid;gap:24px}
 @media(min-width:860px){
-  .hero{padding-top:80px}
-  .hero-grid{grid-template-columns:1fr 480px;gap:64px;align-items:end}
-  .hero p.tag{margin-bottom:80px}
+  .hero{padding-block:36px}
+  .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center}
+  .hero p.tag{margin-bottom:0}
 }
 
 /* ---------- sections / cards ---------- */
@@ -186,5 +186,22 @@ h1,h2,h3{font-family:var(--font);font-weight:400;line-height:1.3;margin:0}
 html[lang="zh"] body, html[lang="zh"] button, html[lang="zh"] input{font-family:system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
 #app:lang(en), #app:lang(fr), .hero-player:lang(en), .hero-player:lang(fr){direction:ltr}
 
-.hero-player>.frame{max-width:190px;margin:0 auto 14px}
-@media(min-width:860px){.hero-player>.frame{max-width:220px}}
+/* Keep the welcome film and its controls together without dominating the plant directory. */
+.hero-player{display:grid;grid-template-columns:144px minmax(0,1fr);align-items:center;gap:20px;padding:20px;border-radius:var(--radius)}
+.hero-player>.frame{width:144px;max-width:100%;margin:0}
+.welcome-controls{min-width:0}
+.hero-player .pt{font-size:.85rem;letter-spacing:0;margin-bottom:12px}
+.hero-player .pbtn{width:48px;height:48px}
+.hero-player .ptop{gap:8px}
+.hero-player .transcript{max-height:132px;margin-top:14px;padding:10px 12px;font-size:.95rem;line-height:1.8}
+.hero .eyebrow{margin-bottom:12px;padding-top:8px}
+.hero h1{font-size:clamp(2.25rem,5vw,3.5rem);margin-bottom:12px}
+.hero p.tag{margin-bottom:0}
+@media(max-width:559px){
+  .hero{padding-block:24px}
+  .hero-grid{gap:20px}
+  .hero-player{grid-template-columns:96px minmax(0,1fr);gap:12px;padding:14px 12px}
+  .hero-player>.frame{width:96px}
+  .hero-player .transcript{max-height:120px;padding:8px;font-size:.88rem}
+  .hero-player .pt{font-size:.8rem;line-height:1.5;margin-bottom:8px}
+}
