@@ -91,6 +91,8 @@ def main():
             if m.get("image"): rec["image"]=m["image"]
             video=ROOT/"video"/lang/f"{pid}.mp4"
             if video.is_file(): rec["video"]=f"video/{lang}/{pid}.mp4"
+            mobile_video=ROOT/"video"/lang/f"{pid}-mobile.mp4"
+            if mobile_video.is_file(): rec["videoMobile"]=f"video/{lang}/{pid}-mobile.mp4"
             items.append(rec)
         all_data[lang]={"welcome":items[0],"plants":items[1:]}
         print(f"{lang}: {len(items)} entries, {sum(bool(i.get('video')) for i in items)} videos")

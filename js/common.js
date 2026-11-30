@@ -86,8 +86,11 @@
   function figure(p, opts) {
     opts = opts || {};
     var cls = 'frame' + (p.image ? ' has-img' : '');
-    var inner = (opts.video && p.video && p.image)
-      ? '<video class="talk" src="' + esc(p.video) + '" poster="' + esc(p.image) + '" playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="' + esc(T.plantCharacter + ' ' + p.name) + '" width="600" height="900"></video>'
+    var useMobileVideo = (window.matchMedia && window.matchMedia('(max-width: 559px)').matches) ||
+      (navigator.connection && navigator.connection.saveData === true);
+    var videoSrc = useMobileVideo && p.videoMobile ? p.videoMobile : p.video;
+    var inner = (opts.video && videoSrc && p.image)
+      ? '<video class="talk" src="' + esc(videoSrc) + '" poster="' + esc(p.image) + '" playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="' + esc(T.plantCharacter + ' ' + p.name) + '" width="600" height="900"></video>'
       : p.image
       ? '<img src="' + esc(p.image) + '" alt="' + esc(T.plantCharacter + ' ' + p.name) + '" ' + (opts.eager ? '' : 'loading="lazy" ') + 'decoding="async" width="683" height="1024">'
       : placeholder(p, opts.name);
