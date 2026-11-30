@@ -11,6 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
 <style>:root{--gold:#BA9863;--beige:#F8F4EF;--ikmah:#3D3936;--oasis:#14332D;--oldtown:#986018;--majdoul:#402022;--sandstone:#E2C6AA;--frankincense:#D6AD68;--mountain:#805E45;--ochre:#D08B67;
  --ink:var(--ikmah);--ink-2:var(--mountain);--line:var(--sandstone);
  --font:"DIN Next LT Arabic","IBM Plex Sans Arabic",system-ui,sans-serif;
@@ -44,6 +45,8 @@ body{overflow-x:hidden}
 .seg label:has(input:focus-visible){outline:2px solid var(--oldtown);outline-offset:2px}
 .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .opt{display:flex;align-items:center;gap:8px;margin-top:12px;font-weight:400;cursor:pointer}
+.language-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:14px;font-weight:500}
+.language-row select{min-height:40px;max-width:62%;padding:6px 9px;border:1px solid var(--line);border-radius:3px;background:var(--beige);color:var(--ink);font:400 .92rem var(--font)}
 .opt input,.pick input{width:20px;height:20px;accent-color:var(--oasis);margin:0;flex:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:8px 18px;border-radius:4px;border:1px solid var(--line);background:var(--beige);color:var(--oasis);font:500 .98rem var(--font);cursor:pointer;text-decoration:none}
 .btn:hover{background:var(--sandstone);border-color:var(--gold)}
@@ -87,7 +90,7 @@ body{overflow-x:hidden}
 .fit.a5{width:148mm;height:210mm}
 .fit.a6{width:105mm;height:148.5mm}
 .fit .sheet{position:absolute;top:0;left:0;transform-origin:0 0}
-.fit.a6 .sheet{transform:scale(.7071)}
+.fit.a6 .sheet{zoom:.7071}
 .sheet{width:148mm;height:210mm;background:var(--beige);display:flex;flex-direction:column;align-items:center;overflow:hidden;font-family:var(--font);color:var(--ink);box-shadow:0 10px 40px rgba(61,57,54,.3)}
 .sheet .band{width:100%;height:5mm;background:var(--frieze) repeat-x center/14mm 7mm;flex:none}
 .sheet .top{width:100%;text-align:center;padding:6mm 10mm 0;flex:none}
@@ -107,6 +110,23 @@ body{overflow-x:hidden}
 .sheet .foot{width:100%;padding:0 10mm 4.5mm;text-align:center;flex:none}
 .sheet .foot img{height:8mm;width:auto;display:block;margin:0 auto 1.5mm}
 .sheet .foot small{font-size:2.6mm;color:var(--mountain)}
+.sheet[dir="ltr"]{font-family:Arial,"Noto Sans SC",sans-serif;direction:ltr}
+.sheet[dir="ltr"] .sci{text-align:left}
+.sheet[lang="fr"] .tag{font-size:2.45mm}
+.sheet[lang="fr"] h1{font-size:10mm;line-height:1.35;overflow-wrap:anywhere}
+.sheet[lang="fr"] h1.long-name{font-size:8mm;line-height:1.35}
+.sheet[lang="fr"] .cta{font-size:4.1mm}
+.sheet[lang="fr"].ent .proj{font-size:7mm;letter-spacing:0}
+.sheet[lang="fr"].ent .tag{font-size:3.1mm}
+.sheet[lang="fr"].ent .entcta{font-size:6.5mm}
+.sheet[lang="zh"]{font-family:"Noto Sans SC",sans-serif}
+.sheet[lang="zh"] h1{font-size:11mm;line-height:1.2}
+.sheet[lang="zh"].ent .proj{font-size:10mm}
+.sheet[lang="zh"] .tag{font-size:3.2mm}
+.stk[dir="ltr"]{font-family:Arial,"Noto Sans SC",sans-serif;direction:ltr}
+.stk[lang="fr"] .sname{font-size:6.7mm;line-height:1.3}
+.stk[lang="fr"] .sname.long-name{font-size:5.5mm;line-height:1.3}
+.stk[lang="zh"]{font-family:"Noto Sans SC",sans-serif}
 /* entrance sign */
 .sheet.ent .top{padding-top:8mm}
 .sheet.ent .proj{font-size:11mm;line-height:1.15;font-weight:300;letter-spacing:.01em}
@@ -189,6 +209,9 @@ body{overflow-x:hidden}
         <label><input type="radio" name="fmt" value="a6">A6<small>لافتة صغيرة</small></label>
         <label><input type="radio" name="fmt" value="sticker">ملصق<small>8 &times; 8 سم</small></label>
       </div>
+      <label class="language-row" for="qr-lang">لغة اللافتة والـQR
+        <select id="qr-lang" aria-label="لغة اللافتة والـQR"><option value="auto">اختيار الزائر (تلقائي)</option><option value="ar">العربية</option><option value="en">English</option><option value="fr">Français</option><option value="zh">中文</option></select>
+      </label>
       <label class="opt"><input type="checkbox" id="marks"><span>علامات القص</span></label>
       <p class="hint"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg><span id="fmt-hint"></span></p>
       <button type="button" class="btn primary" id="print"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><path d="M6 9V3a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v6"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>طباعة المحدد</button>
@@ -203,11 +226,8 @@ body{overflow-x:hidden}
   </main>
 </div>
 
-<div id="store" hidden>
-{{STORE}}
-</div>
-
 <style id="page-css">@page{size:A5 portrait;margin:0}</style>
+<script src="data/print-data.js"></script>
 <script>
 (function () {
   'use strict';
@@ -217,13 +237,17 @@ body{overflow-x:hidden}
     sticker: { w: 210, h: 297, hint: 'ملصقات 8 × 8 سم، ست ملصقات في كل ورقة A4.' }
   };
   var out = document.getElementById('out'), pageCss = document.getElementById('page-css'),
-    store = document.getElementById('store'), marksEl = document.getElementById('marks'),
+    marksEl = document.getElementById('marks'), langEl = document.getElementById('qr-lang'),
     countEl = document.getElementById('count'), toggleBtn = document.getElementById('toggle-all'),
     checks = Array.prototype.slice.call(document.querySelectorAll('#plist input[type=checkbox]'));
   var q = new URLSearchParams(location.search);
   var fmt = FMT[q.get('fmt')] ? q.get('fmt') : 'a5';
+  var QR_LANGS = ['auto','ar','en','fr','zh'];
+  var qrLang = QR_LANGS.indexOf(q.get('qrLang')) >= 0 ? q.get('qrLang') : 'auto';
+  langEl.value = qrLang;
   var only = q.get('only');
-  if (only) {
+  if (only === 'empty') checks.forEach(function (c) { c.checked = false; });
+  else if (only) {
     var set = only.split(',');
     checks.forEach(function (c) { c.checked = set.indexOf(c.value) >= 0; });
   }
@@ -231,37 +255,70 @@ body{overflow-x:hidden}
   Array.prototype.forEach.call(document.querySelectorAll('input[name=fmt]'), function (r) { r.checked = r.value === fmt; });
 
   function selected() { return checks.filter(function (c) { return c.checked; }).map(function (c) { return c.value; }); }
-  function item(id) { return store.querySelector('[data-id="' + id + '"]'); }
+  function item(id) {
+    var lang = qrLang;
+    var list = window.PRINT_DATA && window.PRINT_DATA[lang] && window.PRINT_DATA[lang].items || [];
+    for (var i = 0; i < list.length; i++) if (list[i].id === id) return list[i];
+    return null;
+  }
   function el(cls, html) { var d = document.createElement('div'); d.className = cls; if (html) d.innerHTML = html; return d; }
   var DL_ICON = '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>';
   var CM = '<i class="cm t h l"></i><i class="cm t h r"></i><i class="cm b h l"></i><i class="cm b h r"></i><i class="cm t v l"></i><i class="cm t v r"></i><i class="cm b v l"></i><i class="cm b v r"></i>';
   function cap(it) {
-    return '<div class="cap noprint"><b>' + it.dataset.name + '</b><a class="dl" href="qr/' + it.dataset.id + '.svg" download="alula-qr-' + it.dataset.id + '.svg">' + DL_ICON + 'تحميل الرمز SVG</a></div>';
+    var lang = qrLang === 'auto' ? 'auto' : qrLang, path = lang === 'auto' ? 'qr/' + it.id + '.svg' : 'qr/' + lang + '/' + it.id + '.svg';
+    var label = window.PRINT_DATA[qrLang].copy.download;
+    return '<div class="cap noprint"><b>' + it.name + '</b><a class="dl" href="' + path + '" download="alula-qr-' + it.id + '-' + lang + '.svg">' + DL_ICON + label + '</a></div>';
+  }
+  function setArtwork(elm, lang) {
+    elm.setAttribute('lang', lang); elm.setAttribute('dir', lang === 'ar' || lang === 'auto' ? 'rtl' : 'ltr');
+    if (lang === 'fr') {
+      var title = elm.querySelector('h1') || elm.querySelector('.sname');
+      if (title && title.textContent.length > 18) title.classList.add('long-name');
+    }
+  }
+  function updateDownloads() {
+    var lang = qrLang === 'auto' ? 'auto' : qrLang;
+    document.querySelectorAll('a[data-download]').forEach(function (a) {
+      var id = a.dataset.download; a.href = lang === 'auto' ? 'qr/' + id + '.svg' : 'qr/' + lang + '/' + id + '.svg';
+      a.download = 'alula-qr-' + id + '-' + lang + '.svg';
+      var itemName = window.PRINT_DATA[qrLang].items.filter(function (it) { return it.id === id; })[0].name;
+      a.setAttribute('aria-label', window.PRINT_DATA[qrLang].copy.download + ' — ' + itemName);
+      a.lastChild.nodeValue = window.PRINT_DATA[qrLang].copy.download;
+    });
+  }
+  function updateUrl() {
+    var u = new URL(location.href), ids = selected();
+    u.searchParams.set('fmt', fmt); u.searchParams.set('qrLang', qrLang);
+    if (marksEl.checked) u.searchParams.set('marks','1'); else u.searchParams.delete('marks');
+    if (!ids.length) u.searchParams.set('only','empty');
+    else if (ids.length === checks.length) u.searchParams.delete('only');
+    else u.searchParams.set('only',ids.join(','));
+    history.replaceState(null,'',u.pathname + '?' + u.searchParams.toString() + u.hash);
   }
   function render() {
     var ids = selected(), marks = marksEl.checked;
-    document.body.className = 'fmt-' + fmt + (marks ? ' marks' : '');
+    document.body.className = 'fmt-' + fmt + (marks ? ' marks' : '') + ' lang-' + qrLang;
     out.innerHTML = '';
     countEl.textContent = ids.length + ' من ' + checks.length;
     toggleBtn.textContent = ids.length === checks.length ? 'إلغاء التحديد' : 'تحديد الكل';
     document.getElementById('fmt-hint').textContent = FMT[fmt].hint;
     var w = FMT[fmt].w, h = FMT[fmt].h, pad = marks && fmt !== 'sticker' ? 20 : 0;
     pageCss.textContent = '@page{size:' + (w + pad) + 'mm ' + (h + pad) + 'mm;margin:0}@media print{.slot{height:' + (h + pad - 0.6) + 'mm;overflow:hidden}}';
-    if (!ids.length) { out.innerHTML = '<p class="empty">لم يتم تحديد أي لافتة.</p>'; fit(); return; }
+    if (!ids.length) { out.innerHTML = '<p class="empty">لم يتم تحديد أي لافتة.</p>'; fit(); updateDownloads(); updateUrl(); return; }
     if (fmt === 'sticker') {
       var pg;
       ids.forEach(function (id, i) {
         if (i % 6 === 0) { pg = el('stk-page'); out.appendChild(pg); }
-        var it = item(id), cell = el('scell');
-        cell.appendChild(it.querySelector('.stk').cloneNode(true));
+        var it = item(id), cell = el('scell'); if (!it) return;
+        var sticker = el(''); sticker.innerHTML = it.sticker; sticker = sticker.firstElementChild; setArtwork(sticker, qrLang === 'auto' ? 'ar' : qrLang); cell.appendChild(sticker);
         cell.insertAdjacentHTML('beforeend', CM + cap(it));
         pg.appendChild(cell);
       });
     } else {
       ids.forEach(function (id) {
-        var it = item(id), slot = el('slot'), box = el('box');
+        var it = item(id), slot = el('slot'), box = el('box'); if (!it) return;
         var f = el('fit ' + fmt);
-        f.appendChild(it.querySelector('.sheet').cloneNode(true));
+        var sheet = el(''); sheet.innerHTML = it.sheet; sheet = sheet.firstElementChild; setArtwork(sheet, qrLang === 'auto' ? 'ar' : qrLang); f.appendChild(sheet);
         box.appendChild(f);
         slot.appendChild(box);
         slot.insertAdjacentHTML('beforeend', CM + cap(it));
@@ -269,6 +326,7 @@ body{overflow-x:hidden}
       });
     }
     fit();
+    updateDownloads(); updateUrl();
   }
   function fit() {
     out.style.zoom = '';
@@ -282,6 +340,7 @@ body{overflow-x:hidden}
   });
   checks.forEach(function (c) { c.addEventListener('change', render); });
   marksEl.addEventListener('change', render);
+  langEl.addEventListener('change', function () { qrLang = QR_LANGS.indexOf(langEl.value) >= 0 ? langEl.value : 'auto'; render(); });
   toggleBtn.addEventListener('click', function () {
     var all = selected().length === checks.length;
     checks.forEach(function (c) { c.checked = !all; });
@@ -289,7 +348,12 @@ body{overflow-x:hidden}
   });
   document.getElementById('print').addEventListener('click', function () {
     if (!selected().length) return;
-    window.print();
+    var ready = [];
+    if (document.fonts && document.fonts.ready) ready.push(document.fonts.ready.catch(function () {}));
+    Array.prototype.forEach.call(out.querySelectorAll('img'), function (img) {
+      if (img.decode) ready.push(img.decode().catch(function () {}));
+    });
+    Promise.all(ready).then(function () { window.print(); });
   });
   window.addEventListener('resize', fit);
   render();
