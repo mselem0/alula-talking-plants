@@ -1,64 +1,61 @@
 {
  "date-palm": {
-  "image": "img/date-palm.webp",
+  "image": "img/date-palm.webp?v=20261208",
   "sci": "Phoenix dactylifera 'Barni'"
  },
  "fig": {
-  "image": "img/fig.webp",
+  "image": "img/fig.webp?v=20261208",
   "sci": "Ficus carica"
  },
  "mango": {
-  "image": "img/mango.webp",
+  "image": "img/mango.webp?v=20261208",
   "sci": "Mangifera indica"
  },
  "navel-orange": {
-  "image": "img/navel-orange.webp",
+  "image": "img/navel-orange.webp?v=20261208",
   "sci": "Citrus sinensis 'Navel'"
  },
  "citron": {
-  "image": "img/citron.webp",
+  "image": "img/citron.webp?v=20261208",
   "sci": "Citrus medica"
  },
  "sweet-lemon": {
-  "image": "img/sweet-lemon.webp",
+  "image": "img/sweet-lemon.webp?v=20261208",
   "sci": "Citrus limetta"
  },
  "saffron": {
-  "image": "img/saffron.webp",
+  "image": "img/saffron.webp?v=20261208",
   "sci": "Crocus sativus"
  },
  "tomato": {
-  "image": "img/tomato.webp",
+  "image": "img/tomato.webp?v=20261208",
   "sci": "Solanum lycopersicum"
  },
  "hot-pepper": {
-  "image": "img/hot-pepper.webp",
+  "image": "img/hot-pepper.webp?v=20261208",
   "sci": "Capsicum annuum"
  },
  "rosemary": {
-  "image": "img/rosemary.webp",
+  "image": "img/rosemary.webp?v=20261208",
   "sci": "Salvia rosmarinus"
  },
  "moringa": {
-  "image": "img/moringa.webp",
+  "image": "img/moringa.webp?v=20261208",
   "sci": "Moringa peregrina"
  },
  "grapevine": {
-  "image": "img/grapevine.webp",
+  "image": "img/grapevine.webp?v=20261208",
   "sci": "Vitis vinifera"
  },
  "seedlings": {
-  "image": "img/seedlings.webp"
+  "image": "img/seedlings.webp?v=20261208"
  },
  "henna": {
-  "image": "img/henna.webp",
+  "image": "img/henna.webp?v=20261208",
   "sci": "Lawsonia inermis"
  },
  "hibiscus": {
-  "image": "img/hibiscus.webp",
+  "image": "img/hibiscus.webp?v=20261208",
   "sci": "Hibiscus sabdariffa"
- },
- "welcome": {
-  "image": "img/welcome.webp"
  }
 }

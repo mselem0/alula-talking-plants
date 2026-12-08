@@ -45,7 +45,7 @@ def plant_art(p, lang, arabic):
     sci = f'<div class="sci">{escape(arabic.get("sci", ""))}</div>' if arabic.get("sci") else ""
     sheet = f'''<article class="sheet" aria-label="{escape(cp['plant'])} {name} sign">{BAND}
 <div class="top"><div class="proj">{cp['project']}</div><div class="tag">{cp['tagline']}</div></div>
-<div class="body"><div class="char"><img src="img/{pid}.webp" alt="{escape(cp['plant'])} {name}"></div>
+<div class="body"><div class="char"><img src="img/{pid}.webp?v=20261208" alt="{escape(cp['plant'])} {name}"></div>
 <div class="txt"><h1>{name}</h1>{sci}<div class="cta">{cp['cta']}</div></div></div>
 <div class="mid"><div class="qrwrap">{qr}<p class="qrcap">{cp['caption']}</p></div></div>{FOOT}{BAND}</article>'''
     sticker = f'''<div class="stk" aria-label="{escape(cp['plant'])} {name} sticker"><div class="sband" aria-hidden="true"></div>
@@ -56,7 +56,7 @@ def plant_art(p, lang, arabic):
 def entrance_art(lang):
     source_lang = "ar" if lang == "auto" else lang
     cp = COPY[source_lang]; qr = qr_svg(url(lang=lang if lang != "auto" else None), cp["entrance"] + " QR code")
-    chars = "".join(f'<div class="char"><img src="img/{cid}.webp" alt=""></div>' for cid in ENTRANCE_CHARS)
+    chars = "".join(f'<div class="char"><img src="img/{cid}.webp?v=20261208" alt=""></div>' for cid in ENTRANCE_CHARS)
     sheet = f'''<article class="sheet ent" aria-label="{cp['entrance']} sign">{BAND}
 <div class="top"><div class="proj">{cp['project']}</div><div class="tag">{cp['tagline']}</div></div>
 <div class="chars" aria-hidden="true">{chars}</div><div class="entcta">{cp['entranceCta']}</div>
@@ -67,7 +67,7 @@ def entrance_art(lang):
     return {"id":"entrance", "name":cp["entrance"], "sheet":sheet, "sticker":sticker}
 
 def list_item(pid, name, thumb=None):
-    thumb = thumb or f'<img src="img/{pid}.webp" alt="" width="30" height="42" loading="lazy">'
+    thumb = thumb or f'<img src="img/{pid}.webp?v=20261208" alt="" width="30" height="42" loading="lazy">'
     return f'''<li><label class="pick"><input type="checkbox" value="{pid}" checked>{thumb}<span class="nm">{name}</span></label>
 <a class="dl" data-download="{pid}" href="qr/{pid}.svg" download="alula-qr-{pid}-auto.svg" aria-label="تحميل رمز {name} بصيغة SVG"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></svg>تحميل الرمز SVG</a></li>'''
 

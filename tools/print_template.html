@@ -98,7 +98,7 @@ body{overflow-x:hidden}
 .sheet .tag{font-size:2.9mm;color:var(--oldtown);margin-top:1.8mm;font-weight:500}
 .sheet .body{flex:1;width:100%;display:flex;align-items:center;gap:6mm;padding:3mm 9mm 0;min-height:0}
 .sheet .char{flex:none;width:52mm;aspect-ratio:2/3;border-radius:.6mm;overflow:hidden;background:var(--sandstone);padding:2.2mm;border:.25mm solid var(--gold)}
-.sheet .char img{width:100%;height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.sheet .char img{width:100%;height:100%;object-fit:contain;object-position:50% 50%;background:var(--beige);display:block}
 .sheet .txt{flex:1;min-width:0}
 .sheet h1{margin:0;font:300 14mm/1.1 var(--font);color:var(--oasis)}
 .sheet .sci{direction:ltr;text-align:right;font:italic 400 3.6mm/1.3 var(--font);color:var(--mountain);margin-top:1.5mm}
@@ -227,7 +227,7 @@ body{overflow-x:hidden}
 </div>
 
 <style id="page-css">@page{size:A5 portrait;margin:0}</style>
-<script src="data/print-data.js"></script>
+<script src="data/print-data.js?v=20261208"></script>
 <script>
 (function () {
   'use strict';

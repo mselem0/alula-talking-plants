@@ -86,13 +86,8 @@
   function figure(p, opts) {
     opts = opts || {};
     var cls = 'frame' + (p.image ? ' has-img' : '');
-    var useMobileVideo = (window.matchMedia && window.matchMedia('(max-width: 559px)').matches) ||
-      (navigator.connection && navigator.connection.saveData === true);
-    var videoSrc = useMobileVideo && p.videoMobile ? p.videoMobile : p.video;
-    var inner = (opts.video && videoSrc && p.image)
-      ? '<video class="talk" src="' + esc(videoSrc) + '" poster="' + esc(p.image) + '" playsinline webkit-playsinline preload="auto" disablepictureinpicture disableremoteplayback aria-label="' + esc(T.plantCharacter + ' ' + p.name) + '" width="600" height="900"></video>'
-      : p.image
-      ? '<img src="' + esc(p.image) + '" alt="' + esc(T.plantCharacter + ' ' + p.name) + '" ' + (opts.eager ? '' : 'loading="lazy" ') + 'decoding="async" width="683" height="1024">'
+    var inner = p.image
+      ? '<img src="' + esc(p.image) + '" alt="' + esc(p.name) + '" ' + (opts.eager ? '' : 'loading="lazy" ') + 'decoding="async" width="720" height="1080">'
       : placeholder(p, opts.name);
     return '<div class="' + cls + '">' + inner + '</div>';
   }
@@ -105,8 +100,7 @@
   }
   var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  function createPlayer(root, item, opt) {
-    var video = opt && opt.video || null;
+  function createPlayer(root, item) {
     var phrases = item.phrases;
     root.classList.add('player');
     root.innerHTML =
@@ -123,10 +117,9 @@
     var btn = root.querySelector('.pbtn'), range = root.querySelector('input'),
       cur = root.querySelector('.cur'), tot = root.querySelector('.tot'),
       box = root.querySelector('.transcript'), spans = root.querySelectorAll('.ph-s');
-    /* With a talking video, the video itself carries the voice and is the only clock: it plays
-       untouched and the transcript follows it. Otherwise a plain audio element is used. */
-    var audio = video || new Audio();
-    if (!video) { audio.preload = 'metadata'; audio.src = item.audio; }
+    var audio = new Audio();
+    audio.preload = 'metadata';
+    audio.src = item.audio;
     var idx = -1, raf = 0, dragging = false;
 
     function dur() { return isFinite(audio.duration) && audio.duration > 0 ? audio.duration : item.duration; }
@@ -176,9 +169,8 @@
       else audio.pause();
     });
     audio.addEventListener('play', function () { pauseOthers(); setPlaying(true); cancelAnimationFrame(raf); loop();
-      if (video) root.classList.add('has-video');
       if ('mediaSession' in navigator && window.MediaMetadata) {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: item.name, artist: 'حكايات الواحة' });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: item.name, artist: T.site });
       } });
     audio.addEventListener('pause', function () { setPlaying(false); cancelAnimationFrame(raf); render(); });
     audio.addEventListener('ended', function () { setPlaying(false); cancelAnimationFrame(raf); audio.currentTime = 0; setIdx(-1); render(); });

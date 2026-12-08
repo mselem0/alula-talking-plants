@@ -37,10 +37,7 @@ window.PLANTS_BY_LANG = {
      "t": "استمتعوا بجولتِكم.",
      "s": 17.01
     }
-   ],
-   "image": "img/welcome.webp",
-   "video": "video/ar/welcome.mp4",
-   "videoMobile": "video/ar/welcome-mobile.mp4"
+   ]
   },
   "plants": [
    {
@@ -93,9 +90,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Phoenix dactylifera 'Barni'",
-    "image": "img/date-palm.webp",
-    "video": "video/ar/date-palm.mp4",
-    "videoMobile": "video/ar/date-palm-mobile.mp4"
+    "image": "img/date-palm.webp?v=20261208"
    },
    {
     "id": "fig",
@@ -143,9 +138,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Ficus carica",
-    "image": "img/fig.webp",
-    "video": "video/ar/fig.mp4",
-    "videoMobile": "video/ar/fig-mobile.mp4"
+    "image": "img/fig.webp?v=20261208"
    },
    {
     "id": "mango",
@@ -205,9 +198,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Mangifera indica",
-    "image": "img/mango.webp",
-    "video": "video/ar/mango.mp4",
-    "videoMobile": "video/ar/mango-mobile.mp4"
+    "image": "img/mango.webp?v=20261208"
    },
    {
     "id": "navel-orange",
@@ -259,9 +250,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus sinensis 'Navel'",
-    "image": "img/navel-orange.webp",
-    "video": "video/ar/navel-orange.mp4",
-    "videoMobile": "video/ar/navel-orange-mobile.mp4"
+    "image": "img/navel-orange.webp?v=20261208"
    },
    {
     "id": "citron",
@@ -309,9 +298,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus medica",
-    "image": "img/citron.webp",
-    "video": "video/ar/citron.mp4",
-    "videoMobile": "video/ar/citron-mobile.mp4"
+    "image": "img/citron.webp?v=20261208"
    },
    {
     "id": "sweet-lemon",
@@ -363,9 +350,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus limetta",
-    "image": "img/sweet-lemon.webp",
-    "video": "video/ar/sweet-lemon.mp4",
-    "videoMobile": "video/ar/sweet-lemon-mobile.mp4"
+    "image": "img/sweet-lemon.webp?v=20261208"
    },
    {
     "id": "saffron",
@@ -413,9 +398,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Crocus sativus",
-    "image": "img/saffron.webp",
-    "video": "video/ar/saffron.mp4",
-    "videoMobile": "video/ar/saffron-mobile.mp4"
+    "image": "img/saffron.webp?v=20261208"
    },
    {
     "id": "tomato",
@@ -475,9 +458,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Solanum lycopersicum",
-    "image": "img/tomato.webp",
-    "video": "video/ar/tomato.mp4",
-    "videoMobile": "video/ar/tomato-mobile.mp4"
+    "image": "img/tomato.webp?v=20261208"
    },
    {
     "id": "hot-pepper",
@@ -537,9 +518,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Capsicum annuum",
-    "image": "img/hot-pepper.webp",
-    "video": "video/ar/hot-pepper.mp4",
-    "videoMobile": "video/ar/hot-pepper-mobile.mp4"
+    "image": "img/hot-pepper.webp?v=20261208"
    },
    {
     "id": "rosemary",
@@ -595,9 +574,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Salvia rosmarinus",
-    "image": "img/rosemary.webp",
-    "video": "video/ar/rosemary.mp4",
-    "videoMobile": "video/ar/rosemary-mobile.mp4"
+    "image": "img/rosemary.webp?v=20261208"
    },
    {
     "id": "moringa",
@@ -645,9 +622,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Moringa peregrina",
-    "image": "img/moringa.webp",
-    "video": "video/ar/moringa.mp4",
-    "videoMobile": "video/ar/moringa-mobile.mp4"
+    "image": "img/moringa.webp?v=20261208"
    },
    {
     "id": "grapevine",
@@ -699,9 +674,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Vitis vinifera",
-    "image": "img/grapevine.webp",
-    "video": "video/ar/grapevine.mp4",
-    "videoMobile": "video/ar/grapevine-mobile.mp4"
+    "image": "img/grapevine.webp?v=20261208"
    },
    {
     "id": "seedlings",
@@ -744,9 +717,7 @@ window.PLANTS_BY_LANG = {
       "s": 27.83
      }
     ],
-    "image": "img/seedlings.webp",
-    "video": "video/ar/seedlings.mp4",
-    "videoMobile": "video/ar/seedlings-mobile.mp4"
+    "image": "img/seedlings.webp?v=20261208"
    },
    {
     "id": "henna",
@@ -794,9 +765,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Lawsonia inermis",
-    "image": "img/henna.webp",
-    "video": "video/ar/henna.mp4",
-    "videoMobile": "video/ar/henna-mobile.mp4"
+    "image": "img/henna.webp?v=20261208"
    },
    {
     "id": "hibiscus",
@@ -844,9 +813,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Hibiscus sabdariffa",
-    "image": "img/hibiscus.webp",
-    "video": "video/ar/hibiscus.mp4",
-    "videoMobile": "video/ar/hibiscus-mobile.mp4"
+    "image": "img/hibiscus.webp?v=20261208"
    }
   ]
  },
@@ -899,10 +866,7 @@ window.PLANTS_BY_LANG = {
      "t": "Enjoy your visit.",
      "s": 14.15
     }
-   ],
-   "image": "img/welcome.webp",
-   "video": "video/en/welcome.mp4",
-   "videoMobile": "video/en/welcome-mobile.mp4"
+   ]
   },
   "plants": [
    {
@@ -963,9 +927,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Phoenix dactylifera 'Barni'",
-    "image": "img/date-palm.webp",
-    "video": "video/en/date-palm.mp4",
-    "videoMobile": "video/en/date-palm-mobile.mp4"
+    "image": "img/date-palm.webp?v=20261208"
    },
    {
     "id": "fig",
@@ -1009,9 +971,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Ficus carica",
-    "image": "img/fig.webp",
-    "video": "video/en/fig.mp4",
-    "videoMobile": "video/en/fig-mobile.mp4"
+    "image": "img/fig.webp?v=20261208"
    },
    {
     "id": "mango",
@@ -1071,9 +1031,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Mangifera indica",
-    "image": "img/mango.webp",
-    "video": "video/en/mango.mp4",
-    "videoMobile": "video/en/mango-mobile.mp4"
+    "image": "img/mango.webp?v=20261208"
    },
    {
     "id": "navel-orange",
@@ -1129,9 +1087,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus sinensis 'Navel'",
-    "image": "img/navel-orange.webp",
-    "video": "video/en/navel-orange.mp4",
-    "videoMobile": "video/en/navel-orange-mobile.mp4"
+    "image": "img/navel-orange.webp?v=20261208"
    },
    {
     "id": "citron",
@@ -1179,9 +1135,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus medica",
-    "image": "img/citron.webp",
-    "video": "video/en/citron.mp4",
-    "videoMobile": "video/en/citron-mobile.mp4"
+    "image": "img/citron.webp?v=20261208"
    },
    {
     "id": "sweet-lemon",
@@ -1241,9 +1195,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus limetta",
-    "image": "img/sweet-lemon.webp",
-    "video": "video/en/sweet-lemon.mp4",
-    "videoMobile": "video/en/sweet-lemon-mobile.mp4"
+    "image": "img/sweet-lemon.webp?v=20261208"
    },
    {
     "id": "saffron",
@@ -1295,9 +1247,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Crocus sativus",
-    "image": "img/saffron.webp",
-    "video": "video/en/saffron.mp4",
-    "videoMobile": "video/en/saffron-mobile.mp4"
+    "image": "img/saffron.webp?v=20261208"
    },
    {
     "id": "tomato",
@@ -1361,9 +1311,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Solanum lycopersicum",
-    "image": "img/tomato.webp",
-    "video": "video/en/tomato.mp4",
-    "videoMobile": "video/en/tomato-mobile.mp4"
+    "image": "img/tomato.webp?v=20261208"
    },
    {
     "id": "hot-pepper",
@@ -1431,9 +1379,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Capsicum annuum",
-    "image": "img/hot-pepper.webp",
-    "video": "video/en/hot-pepper.mp4",
-    "videoMobile": "video/en/hot-pepper-mobile.mp4"
+    "image": "img/hot-pepper.webp?v=20261208"
    },
    {
     "id": "rosemary",
@@ -1489,9 +1435,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Salvia rosmarinus",
-    "image": "img/rosemary.webp",
-    "video": "video/en/rosemary.mp4",
-    "videoMobile": "video/en/rosemary-mobile.mp4"
+    "image": "img/rosemary.webp?v=20261208"
    },
    {
     "id": "moringa",
@@ -1535,9 +1479,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Moringa peregrina",
-    "image": "img/moringa.webp",
-    "video": "video/en/moringa.mp4",
-    "videoMobile": "video/en/moringa-mobile.mp4"
+    "image": "img/moringa.webp?v=20261208"
    },
    {
     "id": "grapevine",
@@ -1585,9 +1527,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Vitis vinifera",
-    "image": "img/grapevine.webp",
-    "video": "video/en/grapevine.mp4",
-    "videoMobile": "video/en/grapevine-mobile.mp4"
+    "image": "img/grapevine.webp?v=20261208"
    },
    {
     "id": "seedlings",
@@ -1642,9 +1582,7 @@ window.PLANTS_BY_LANG = {
       "s": 24.67
      }
     ],
-    "image": "img/seedlings.webp",
-    "video": "video/en/seedlings.mp4",
-    "videoMobile": "video/en/seedlings-mobile.mp4"
+    "image": "img/seedlings.webp?v=20261208"
    },
    {
     "id": "henna",
@@ -1700,9 +1638,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Lawsonia inermis",
-    "image": "img/henna.webp",
-    "video": "video/en/henna.mp4",
-    "videoMobile": "video/en/henna-mobile.mp4"
+    "image": "img/henna.webp?v=20261208"
    },
    {
     "id": "hibiscus",
@@ -1766,9 +1702,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Hibiscus sabdariffa",
-    "image": "img/hibiscus.webp",
-    "video": "video/en/hibiscus.mp4",
-    "videoMobile": "video/en/hibiscus-mobile.mp4"
+    "image": "img/hibiscus.webp?v=20261208"
    }
   ]
  },
@@ -1817,10 +1751,7 @@ window.PLANTS_BY_LANG = {
      "t": "Bonne visite.",
      "s": 15.41
     }
-   ],
-   "image": "img/welcome.webp",
-   "video": "video/fr/welcome.mp4",
-   "videoMobile": "video/fr/welcome-mobile.mp4"
+   ]
   },
   "plants": [
    {
@@ -1873,9 +1804,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Phoenix dactylifera 'Barni'",
-    "image": "img/date-palm.webp",
-    "video": "video/fr/date-palm.mp4",
-    "videoMobile": "video/fr/date-palm-mobile.mp4"
+    "image": "img/date-palm.webp?v=20261208"
    },
    {
     "id": "fig",
@@ -1915,9 +1844,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Ficus carica",
-    "image": "img/fig.webp",
-    "video": "video/fr/fig.mp4",
-    "videoMobile": "video/fr/fig-mobile.mp4"
+    "image": "img/fig.webp?v=20261208"
    },
    {
     "id": "mango",
@@ -1969,9 +1896,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Mangifera indica",
-    "image": "img/mango.webp",
-    "video": "video/fr/mango.mp4",
-    "videoMobile": "video/fr/mango-mobile.mp4"
+    "image": "img/mango.webp?v=20261208"
    },
    {
     "id": "navel-orange",
@@ -2015,9 +1940,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus sinensis 'Navel'",
-    "image": "img/navel-orange.webp",
-    "video": "video/fr/navel-orange.mp4",
-    "videoMobile": "video/fr/navel-orange-mobile.mp4"
+    "image": "img/navel-orange.webp?v=20261208"
    },
    {
     "id": "citron",
@@ -2061,9 +1984,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus medica",
-    "image": "img/citron.webp",
-    "video": "video/fr/citron.mp4",
-    "videoMobile": "video/fr/citron-mobile.mp4"
+    "image": "img/citron.webp?v=20261208"
    },
    {
     "id": "sweet-lemon",
@@ -2111,9 +2032,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus limetta",
-    "image": "img/sweet-lemon.webp",
-    "video": "video/fr/sweet-lemon.mp4",
-    "videoMobile": "video/fr/sweet-lemon-mobile.mp4"
+    "image": "img/sweet-lemon.webp?v=20261208"
    },
    {
     "id": "saffron",
@@ -2165,9 +2084,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Crocus sativus",
-    "image": "img/saffron.webp",
-    "video": "video/fr/saffron.mp4",
-    "videoMobile": "video/fr/saffron-mobile.mp4"
+    "image": "img/saffron.webp?v=20261208"
    },
    {
     "id": "tomato",
@@ -2223,9 +2140,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Solanum lycopersicum",
-    "image": "img/tomato.webp",
-    "video": "video/fr/tomato.mp4",
-    "videoMobile": "video/fr/tomato-mobile.mp4"
+    "image": "img/tomato.webp?v=20261208"
    },
    {
     "id": "hot-pepper",
@@ -2285,9 +2200,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Capsicum annuum",
-    "image": "img/hot-pepper.webp",
-    "video": "video/fr/hot-pepper.mp4",
-    "videoMobile": "video/fr/hot-pepper-mobile.mp4"
+    "image": "img/hot-pepper.webp?v=20261208"
    },
    {
     "id": "rosemary",
@@ -2339,9 +2252,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Salvia rosmarinus",
-    "image": "img/rosemary.webp",
-    "video": "video/fr/rosemary.mp4",
-    "videoMobile": "video/fr/rosemary-mobile.mp4"
+    "image": "img/rosemary.webp?v=20261208"
    },
    {
     "id": "moringa",
@@ -2385,9 +2296,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Moringa peregrina",
-    "image": "img/moringa.webp",
-    "video": "video/fr/moringa.mp4",
-    "videoMobile": "video/fr/moringa-mobile.mp4"
+    "image": "img/moringa.webp?v=20261208"
    },
    {
     "id": "grapevine",
@@ -2435,9 +2344,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Vitis vinifera",
-    "image": "img/grapevine.webp",
-    "video": "video/fr/grapevine.mp4",
-    "videoMobile": "video/fr/grapevine-mobile.mp4"
+    "image": "img/grapevine.webp?v=20261208"
    },
    {
     "id": "seedlings",
@@ -2484,9 +2391,7 @@ window.PLANTS_BY_LANG = {
       "s": 24.31
      }
     ],
-    "image": "img/seedlings.webp",
-    "video": "video/fr/seedlings.mp4",
-    "videoMobile": "video/fr/seedlings-mobile.mp4"
+    "image": "img/seedlings.webp?v=20261208"
    },
    {
     "id": "henna",
@@ -2534,9 +2439,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Lawsonia inermis",
-    "image": "img/henna.webp",
-    "video": "video/fr/henna.mp4",
-    "videoMobile": "video/fr/henna-mobile.mp4"
+    "image": "img/henna.webp?v=20261208"
    },
    {
     "id": "hibiscus",
@@ -2584,9 +2487,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Hibiscus sabdariffa",
-    "image": "img/hibiscus.webp",
-    "video": "video/fr/hibiscus.mp4",
-    "videoMobile": "video/fr/hibiscus-mobile.mp4"
+    "image": "img/hibiscus.webp?v=20261208"
    }
   ]
  },
@@ -2627,10 +2528,7 @@ window.PLANTS_BY_LANG = {
      "t": "祝您参观愉快。",
      "s": 14.24
     }
-   ],
-   "image": "img/welcome.webp",
-   "video": "video/zh/welcome.mp4",
-   "videoMobile": "video/zh/welcome-mobile.mp4"
+   ]
   },
   "plants": [
    {
@@ -2687,9 +2585,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Phoenix dactylifera 'Barni'",
-    "image": "img/date-palm.webp",
-    "video": "video/zh/date-palm.mp4",
-    "videoMobile": "video/zh/date-palm-mobile.mp4"
+    "image": "img/date-palm.webp?v=20261208"
    },
    {
     "id": "fig",
@@ -2737,9 +2633,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Ficus carica",
-    "image": "img/fig.webp",
-    "video": "video/zh/fig.mp4",
-    "videoMobile": "video/zh/fig-mobile.mp4"
+    "image": "img/fig.webp?v=20261208"
    },
    {
     "id": "mango",
@@ -2787,9 +2681,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Mangifera indica",
-    "image": "img/mango.webp",
-    "video": "video/zh/mango.mp4",
-    "videoMobile": "video/zh/mango-mobile.mp4"
+    "image": "img/mango.webp?v=20261208"
    },
    {
     "id": "navel-orange",
@@ -2845,9 +2737,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus sinensis 'Navel'",
-    "image": "img/navel-orange.webp",
-    "video": "video/zh/navel-orange.mp4",
-    "videoMobile": "video/zh/navel-orange-mobile.mp4"
+    "image": "img/navel-orange.webp?v=20261208"
    },
    {
     "id": "citron",
@@ -2903,9 +2793,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus medica",
-    "image": "img/citron.webp",
-    "video": "video/zh/citron.mp4",
-    "videoMobile": "video/zh/citron-mobile.mp4"
+    "image": "img/citron.webp?v=20261208"
    },
    {
     "id": "sweet-lemon",
@@ -2953,9 +2841,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Citrus limetta",
-    "image": "img/sweet-lemon.webp",
-    "video": "video/zh/sweet-lemon.mp4",
-    "videoMobile": "video/zh/sweet-lemon-mobile.mp4"
+    "image": "img/sweet-lemon.webp?v=20261208"
    },
    {
     "id": "saffron",
@@ -3003,9 +2889,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Crocus sativus",
-    "image": "img/saffron.webp",
-    "video": "video/zh/saffron.mp4",
-    "videoMobile": "video/zh/saffron-mobile.mp4"
+    "image": "img/saffron.webp?v=20261208"
    },
    {
     "id": "tomato",
@@ -3069,9 +2953,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Solanum lycopersicum",
-    "image": "img/tomato.webp",
-    "video": "video/zh/tomato.mp4",
-    "videoMobile": "video/zh/tomato-mobile.mp4"
+    "image": "img/tomato.webp?v=20261208"
    },
    {
     "id": "hot-pepper",
@@ -3143,9 +3025,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Capsicum annuum",
-    "image": "img/hot-pepper.webp",
-    "video": "video/zh/hot-pepper.mp4",
-    "videoMobile": "video/zh/hot-pepper-mobile.mp4"
+    "image": "img/hot-pepper.webp?v=20261208"
    },
    {
     "id": "rosemary",
@@ -3225,9 +3105,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Salvia rosmarinus",
-    "image": "img/rosemary.webp",
-    "video": "video/zh/rosemary.mp4",
-    "videoMobile": "video/zh/rosemary-mobile.mp4"
+    "image": "img/rosemary.webp?v=20261208"
    },
    {
     "id": "moringa",
@@ -3291,9 +3169,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Moringa peregrina",
-    "image": "img/moringa.webp",
-    "video": "video/zh/moringa.mp4",
-    "videoMobile": "video/zh/moringa-mobile.mp4"
+    "image": "img/moringa.webp?v=20261208"
    },
    {
     "id": "grapevine",
@@ -3357,9 +3233,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Vitis vinifera",
-    "image": "img/grapevine.webp",
-    "video": "video/zh/grapevine.mp4",
-    "videoMobile": "video/zh/grapevine-mobile.mp4"
+    "image": "img/grapevine.webp?v=20261208"
    },
    {
     "id": "seedlings",
@@ -3406,9 +3280,7 @@ window.PLANTS_BY_LANG = {
       "s": 25.99
      }
     ],
-    "image": "img/seedlings.webp",
-    "video": "video/zh/seedlings.mp4",
-    "videoMobile": "video/zh/seedlings-mobile.mp4"
+    "image": "img/seedlings.webp?v=20261208"
    },
    {
     "id": "henna",
@@ -3472,9 +3344,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Lawsonia inermis",
-    "image": "img/henna.webp",
-    "video": "video/zh/henna.mp4",
-    "videoMobile": "video/zh/henna-mobile.mp4"
+    "image": "img/henna.webp?v=20261208"
    },
    {
     "id": "hibiscus",
@@ -3530,9 +3400,7 @@ window.PLANTS_BY_LANG = {
      }
     ],
     "sci": "Hibiscus sabdariffa",
-    "image": "img/hibiscus.webp",
-    "video": "video/zh/hibiscus.mp4",
-    "videoMobile": "video/zh/hibiscus-mobile.mp4"
+    "image": "img/hibiscus.webp?v=20261208"
    }
   ]
  }
